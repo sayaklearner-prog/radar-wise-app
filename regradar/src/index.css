@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  
+  --color-success: hsl(var(--success));
+  --color-warning: hsl(var(--warning));
+  --color-critical: hsl(var(--critical));
+
+  --color-sidebar: hsl(var(--sidebar-background));
+  --color-sidebar-foreground: hsl(var(--sidebar-foreground));
+  --color-sidebar-primary: hsl(var(--sidebar-primary));
+  --color-sidebar-primary-foreground: hsl(var(--sidebar-primary-foreground));
+  --color-sidebar-accent: hsl(var(--sidebar-accent));
+  --color-sidebar-accent-foreground: hsl(var(--sidebar-accent-foreground));
+  --color-sidebar-border: hsl(var(--sidebar-border));
+  --color-sidebar-ring: hsl(var(--sidebar-ring));
+
+  --animate-pulse-dot: pulse-dot 1.6s ease-in-out infinite;
+
+  @keyframes pulse-dot {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+}
+
+:root {
+  --background: 210 20% 98%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+  --primary: 222 84% 16%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 210 30% 95%;
+  --secondary-foreground: 222 47% 14%;
+  --muted: 210 30% 96%;
+  --muted-foreground: 215 16% 45%;
+  --accent: 199 89% 48%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 75% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --success: 152 65% 38%;
+  --warning: 35 92% 50%;
+  --critical: 350 80% 50%;
+  --border: 214 25% 90%;
+  --input: 214 25% 90%;
+  --ring: 199 89% 48%;
+  --radius: .5rem;
+  --sidebar-background: 222 47% 11%;
+  --sidebar-foreground: 210 30% 88%;
+  --sidebar-primary: 199 89% 48%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 222 40% 16%;
+  --sidebar-accent-foreground: 210 40% 98%;
+  --sidebar-border: 222 40% 18%;
+  --sidebar-ring: 199 89% 48%;
+}
+
+.dark {
+  --background: 222 47% 8%;
+  --foreground: 210 30% 96%;
+  --card: 222 47% 11%;
+  --card-foreground: 210 30% 96%;
+  --popover: 222 47% 11%;
+  --popover-foreground: 210 30% 96%;
+  --primary: 199 89% 48%;
+  --primary-foreground: 222 47% 11%;
+  --secondary: 222 40% 16%;
+  --secondary-foreground: 210 30% 96%;
+  --muted: 222 40% 16%;
+  --muted-foreground: 215 16% 65%;
+  --accent: 199 89% 48%;
+  --accent-foreground: 222 47% 11%;
+  --destructive: 0 75% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 222 40% 18%;
+  --input: 222 40% 18%;
+  --ring: 199 89% 48%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom panels and chips styling matching original RegRadar */
+.panel {
+  border-radius: calc(var(--radius) - 2px);
+  border-width: 1px;
+  border-color: hsl(var(--border));
+  background-color: hsl(var(--card));
+}
+
+.panel-pad {
+  padding: 1rem;
+}
+
+@media (min-width: 768px) {
+  .panel-pad {
+    padding: 1.25rem;
+  }
+}
+
+.stat-num {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 600;
+  letter-spacing: -.025em;
+  color: hsl(var(--foreground));
+}
+
+.stat-label {
+  font-size: .75rem;
+  line-height: 1rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .025em;
+  color: hsl(var(--muted-foreground));
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  border-radius: .25rem;
+  border-width: 1px;
+  padding: .125rem .5rem;
+  font-size: .75rem;
+  line-height: 1rem;
+  font-weight: 500;
+}

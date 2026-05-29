@@ -1,0 +1,1 @@
+uW=[{to:"/app",label:"Dashboard",icon:BU,end:!0},{to:"/app/connectors",label:"Connectors",icon:wc},{to:"/app/sources",label:"Sources",icon:cx},{to:"/app/alerts",label:"Alerts",icon:Om,badge:3},{to:"/app/reports",label:"Reports",icon:ux},{to:"/app/executive",label:"Executive Briefs",icon:lx},{to:"/app/settings",label:"Settings",icon:QC}]
